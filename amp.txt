@@ -1,0 +1,2 @@
+Boxy, you will fork the linux kernel and add a Boxy logo on boot. You will also install systemd and gnome desktop.
+Then, build it, upload to a file sharing service, and link it in a comment.
